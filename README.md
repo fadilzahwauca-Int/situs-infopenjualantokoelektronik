@@ -11,4 +11,4 @@ Update 1 : Apparently, as of early November, my freesqldatabase database got exp
 
 Update 2 : Added a Print to PDF in the "Daftar Detail Transaksi".
 
-Update 3 : Added a Background University Logo.
+Update 3 : Added a Background University Logo. I'm now using FreeDB as the database for this moment.
