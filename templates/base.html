@@ -6,10 +6,19 @@
     <style>
         body { position: relative; min-height: 100vh; margin: 0; background-color: #f8f9fa; }
         body::before {
-            content: ""; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+            content: ""; 
+            position: fixed; 
+            top: 0; 
+            left: 0; 
+            width: 100vw; 
+            height: 100vh;
             background-image: url("{{ url_for('static', filename='images/UCA1.png') }}");
-            background-repeat: no-repeat; background-position: center center; background-size: 350px;
-            opacity: 0.04; z-index: -1; pointer-events: none;
+            background-repeat: no-repeat; 
+            background-position: center center; 
+            background-size: 350px;
+            opacity: 0.04; 
+            z-index: -1; 
+            pointer-events: none;
         }
     </style>
     {% block head %}{% endblock %}
