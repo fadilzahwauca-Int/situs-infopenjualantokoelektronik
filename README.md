@@ -10,4 +10,5 @@ I want to delete the database with a new one, but i suddenly got hit with paywal
 Update 1 : Apparently, as of early November, my freesqldatabase database got expired. Bruh. I went and build a new account for it to keep maintenance of the website due to a presentation from my professor? She's saying that the class needs to do a presentation because we cant do presentations very well.
 
 Update 2 : Added a Print to PDF in the "Daftar Detail Transaksi".
+
 Update 3 : Added a Background University Logo.
