@@ -1,0 +1,26 @@
+
+body {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f8f9fa; 
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYntB9tQ427dCBb-DFGb1AwY88J1LtYZz2T7U5KAUiZTbAwl1h-jw1AfM&s=10');
+    
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 350px; 
+    
+    opacity: 0.04; 
+    z-index: -1; 
+    pointer-events: none; 
+}
