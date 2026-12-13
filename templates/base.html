@@ -2,28 +2,50 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>TechMart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}TechMart{% endblock %}</title>
     <style>
-        body { position: relative; min-height: 100vh; margin: 0; background-color: #f8f9fa; }
-        body::before {
-            content: ""; 
-            position: fixed; 
-            top: 0; 
-            left: 0; 
-            width: 100vw; 
-            height: 100vh;
-            background-image: url("{{ url_for('static', filename='UCA1.png') }}");
-            background-repeat: no-repeat; 
-            background-position: center center; 
-            background-size: 350px;
-            opacity: 0.4; 
-            z-index: -1; 
-            pointer-events: none;
+        body {
+            position: relative;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f8f9fa;
+        }
+        .brand-logo {
+            position: fixed;
+            top: 14px;
+            right: 18px;
+            z-index: 1050;
+            display: block;
+            text-decoration: none;
+        }
+        .brand-logo img {
+            width: 175px;
+            height: auto;
+            display: block;
+            background: #ffffff;
+            padding: 6px 14px;
+            border-radius: 10px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .brand-logo:hover img {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+        }
+
+        @media (max-width: 576px) {
+            .brand-logo img { width: 120px; padding: 4px 8px; }
         }
     </style>
+
     {% block head %}{% endblock %}
 </head>
 <body>
+    <a href="/" class="brand-logo" title="Universitas Cendekia Abditama">
+        <img src="{{ url_for('static', filename='UCA1.png') }}" alt="UCA Logo">
+    </a>
+
     {% block content %}{% endblock %}
 </body>
 </html>
